@@ -1,5 +1,8 @@
 # Deepgram - A Node In Layers Package
 
+![Unit Tests](https://github.com/Node-In-Layers/deepgram/actions/workflows/ut.yml/badge.svg?branch=main)
+[![Coverage Status](https://coveralls.io/repos/github/Node-In-Layers/deepgram/badge.svg?branch=main)](https://coveralls.io/github/Node-In-Layers/deepgram?branch=main)
+
 Deepgram SDK support for Node In Layers systems, with a browser-compatible API and a `nil-deepgram` command-line application.
 
 ## Quick start
